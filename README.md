@@ -1,0 +1,1 @@
+# SEGAKLINK-NO-AA
